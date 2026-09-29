@@ -73,7 +73,7 @@ TinyGPSPlus gps;
 HardwareSerial GPS(1);
 HardwareSerial sim900(2);
 
-const char PHONE[] = "+8801301375071";
+const char PHONE[] = "+xxxxxxxxxxxx"; // Replace with your phone number
 
 // Forward declarations for GPS/SIM functions
 void updateGPS();

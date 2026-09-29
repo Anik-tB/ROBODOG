@@ -5,7 +5,7 @@ HardwareSerial sim900(2);
 #define SIM_RX 16
 #define SIM_TX 17
 
-const char PHONE[] = "+8801301375071";
+const char PHONE[] = "+xxxxxxxxxxxx"; // Replace with your phone number
 
 void setup() {
   Serial.begin(115200);
