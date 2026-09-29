@@ -96,7 +96,7 @@ flowchart TD
 
     subgraph NetworkClient ["📱 Operator / Rescue Personnel"]
         PHONE[Smartphone / Tablet / PC] -- "Wi-Fi Web Dashboard / Captive Portal" --> ESP_MAIN
-        SIM -- "Cellular SMS (GPS + Gas/Person Alert)" --> MOBILE[Emergency Phone: +8801301375071]
+        SIM -- "Cellular SMS (GPS + Gas/Person Alert)" --> MOBILE[Emergency Phone / Operator]
     end
 ```
 
@@ -198,7 +198,7 @@ ROBODOG/
    #define AP_PASS  "12345678"
 
    // Emergency recipient phone number
-   const char PHONE[] = "+8801301375071";
+   const char PHONE[] = "+xxxxxxxxxxxx"; // Enter your phone number with country code
 
    // Gas sensor alert threshold
    const int GAS_THRESHOLD = 2000;
